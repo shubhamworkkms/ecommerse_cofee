@@ -193,7 +193,59 @@ window.RR = (() => {
     }
   }
 
+  function initPasswordToggles() {
+    document.querySelectorAll('input[type="password"]').forEach((input) => {
+      if (input.dataset.pwReady === '1') return;
+      input.dataset.pwReady = '1';
+
+      const wrap = document.createElement('div');
+      wrap.className = 'rr-pw-wrap';
+      if (input.classList.contains('form-control-sm')) {
+        wrap.classList.add('rr-pw-sm');
+      }
+
+      const parent = input.parentNode;
+      if (!parent) return;
+      parent.insertBefore(wrap, input);
+      wrap.appendChild(input);
+      input.classList.add('rr-pw-input');
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'rr-pw-toggle';
+      btn.setAttribute('aria-label', 'Show password');
+      btn.setAttribute('title', 'Show password');
+      btn.setAttribute('aria-pressed', 'false');
+      btn.innerHTML = '<i class="bi bi-eye" aria-hidden="true"></i>';
+      wrap.appendChild(btn);
+
+      const syncHasValue = () => {
+        wrap.classList.toggle('is-typing', input.value.length > 0);
+      };
+      syncHasValue();
+      input.addEventListener('input', syncHasValue);
+
+      btn.addEventListener('mousedown', (e) => {
+        e.preventDefault();
+      });
+
+      btn.addEventListener('click', () => {
+        const show = input.type === 'password';
+        input.type = show ? 'text' : 'password';
+        btn.setAttribute('aria-pressed', show ? 'true' : 'false');
+        btn.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+        btn.setAttribute('title', show ? 'Hide password' : 'Show password');
+        btn.classList.toggle('is-visible', show);
+        btn.innerHTML = show
+          ? '<i class="bi bi-eye-slash" aria-hidden="true"></i>'
+          : '<i class="bi bi-eye" aria-hidden="true"></i>';
+        input.focus({ preventScroll: true });
+      });
+    });
+  }
+
   function initGlobalHandlers() {
+    initPasswordToggles();
     syncMobileHeaderOffset();
     window.addEventListener('resize', syncMobileHeaderOffset, { passive: true });
     document.addEventListener('click', (e) => {

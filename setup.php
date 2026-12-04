@@ -133,6 +133,10 @@ if (is_post()) {
             border-color: #583c29;
             color: #fff;
         }
+        .rr-pw-wrap { position: relative; width: 100%; }
+        .rr-pw-wrap .rr-pw-input { padding-right: 2.5rem; }
+        .rr-pw-toggle { position: absolute; top: 50%; right: 0.35rem; transform: translateY(-50%); width: 2rem; height: 2rem; border: 0; background: transparent; color: #766458; opacity: 0.75; display: inline-flex; align-items: center; justify-content: center; border-radius: 0.4rem; cursor: pointer; z-index: 4; }
+        .rr-pw-wrap:focus-within .rr-pw-toggle, .rr-pw-wrap.is-typing .rr-pw-toggle, .rr-pw-toggle:hover { opacity: 1; color: #2c1e16; }
     </style>
 </head>
 <body>
@@ -193,5 +197,6 @@ if (is_post()) {
         </form>
     </div>
 </div>
+<script src="<?= e(url('assets/js/app.js')) ?>"></script>
 </body>
 </html>

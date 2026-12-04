@@ -154,3 +154,46 @@ body {
   }
 }
 
+/* Password Visibility Toggle */
+.rr-pw-wrap {
+  position: relative;
+  width: 100%;
+}
+.rr-pw-wrap .rr-pw-input {
+  padding-right: 2.35rem;
+}
+.rr-pw-toggle {
+  position: absolute;
+  top: 50%;
+  right: 0.3rem;
+  transform: translateY(-50%);
+  width: 1.85rem;
+  height: 1.85rem;
+  border: 0;
+  background: transparent;
+  color: #766458;
+  opacity: 0.72;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.35rem;
+  cursor: pointer;
+  z-index: 4;
+  transition: color 0.15s ease, opacity 0.15s ease, background-color 0.15s ease;
+}
+.rr-pw-wrap:focus-within .rr-pw-toggle,
+.rr-pw-wrap.is-typing .rr-pw-toggle,
+.rr-pw-toggle:hover {
+  opacity: 1;
+  color: #1c120c;
+}
+.rr-pw-toggle:hover,
+.rr-pw-toggle:focus-visible {
+  background-color: rgba(111, 78, 55, 0.08);
+  outline: none;
+}
+.rr-pw-toggle.is-visible {
+  opacity: 1;
+  color: var(--admin-coffee);
+}
+
