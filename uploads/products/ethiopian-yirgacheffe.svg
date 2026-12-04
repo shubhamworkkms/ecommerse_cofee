@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b2316"/>
+      <stop offset="100%" stop-color="#7f4f24"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#g)"/>
+  <circle cx="520" cy="95" r="140" fill="#f4a261" opacity="0.14"/>
+  <circle cx="110" cy="400" r="160" fill="#f4a261" opacity="0.10"/>
+  <g transform="translate(220,105)">
+    <rect x="20" y="30" width="160" height="200" rx="18" fill="#fffcf8" opacity="0.95"/>
+    <rect x="35" y="18" width="130" height="22" rx="8" fill="#f4a261"/>
+    <circle cx="100" cy="120" r="38" fill="#3b2316" opacity="0.15"/>
+    <path d="M84,120 C84,102 116,102 116,120 C116,138 84,138 84,120 Z" fill="#3b2316"/>
+    <path d="M98,105 Q104,120 96,135" stroke="#fffcf8" stroke-width="3" fill="none"/>
+    <rect x="46" y="176" width="108" height="10" rx="5" fill="#3b2316" opacity="0.8"/>
+    <rect x="64" y="196" width="72" height="7" rx="3.5" fill="#f4a261" opacity="0.9"/>
+  </g>
+  <rect x="40" y="34" width="170" height="30" rx="15" fill="#f4a261" opacity="0.9"/>
+  <text x="125" y="54" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1f140e">SINGLE ORIGIN</text>
+  <text x="320" y="395" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#fffcf8">Ethiopian Yirgacheffe</text>
+  <text x="320" y="428" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#f2e8dc" opacity="0.88">Bergamot &bull; Jasmine &bull; Peach</text>
+</svg>

@@ -1,0 +1,156 @@
+:root {
+  --admin-sidebar-bg: #1c120c;
+  --admin-accent: #c88a4b;
+  --admin-coffee: #6f4e37;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f4f1ed;
+  color: #2c1e16;
+}
+
+.admin-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  width: 260px;
+  background-color: var(--admin-sidebar-bg);
+  color: #e9dfd5;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-sidebar .nav-link {
+  color: #cbbba9;
+  padding: 0.62rem 1rem;
+  border-radius: 0.55rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.15rem;
+}
+
+.admin-sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.admin-sidebar .nav-link.active {
+  background: var(--admin-coffee);
+  color: #fff;
+  font-weight: 600;
+}
+
+.admin-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-topbar {
+  background: #fff;
+  border-bottom: 1px solid #e6dfd6;
+  padding: 0.75rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+.kpi-card {
+  background: #fff;
+  border: 1px solid #e6dfd6;
+  border-radius: 0.9rem;
+  padding: 1.15rem;
+  height: 100%;
+  transition: transform 0.18s;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+}
+
+.kpi-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.admin-card {
+  background: #fff;
+  border: 1px solid #e6dfd6;
+  border-radius: 0.9rem;
+}
+
+.btn-coffee {
+  background-color: var(--admin-coffee);
+  border-color: var(--admin-coffee);
+  color: #fff;
+}
+
+.btn-coffee:hover {
+  background-color: #543927;
+  border-color: #543927;
+  color: #fff;
+}
+
+/* Tablet Landscape (992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .admin-sidebar {
+    width: 220px;
+  }
+}
+
+/* Tablet Portrait & Mobile (<= 991.98px) */
+@media (max-width: 991.98px) {
+  .admin-sidebar {
+    display: none;
+  }
+  .admin-topbar {
+    padding: 0.65rem 1rem;
+  }
+  .admin-topbar h1 {
+    font-size: 1rem;
+  }
+  .nav-pills.rr-scroll-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.35rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  .nav-pills.rr-scroll-pills .nav-link {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .kpi-card {
+    padding: 0.85rem;
+  }
+  .kpi-card .fs-4 {
+    font-size: 1.15rem !important;
+  }
+  .kpi-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+  .admin-card {
+    padding: 1rem !important;
+  }
+}
+

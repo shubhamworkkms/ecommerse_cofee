@@ -1,0 +1,21 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Logs & temp files
+*.log
+/tmp/
+
+# Environment overrides
+.env
+.env.*
+
+# Runtime user uploads (keep seed product & category artwork)
+/uploads/avatars/*
+!/uploads/avatars/.gitkeep
+/uploads/returns/*
+!/uploads/returns/.gitkeep

@@ -1,0 +1,4 @@
+#https://app.brevo.com/
+#smtp://smtp.gmail.com
+#otp mobile use 
+#https://2factor.in/
